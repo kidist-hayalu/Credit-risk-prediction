@@ -20,7 +20,7 @@ Key focus areas:
 
 ## Tech  Stack
 - **Languages:** Python 3.11+
-- **Libraries:** Numpy, Pnadas, Sickitlearn, Matplotlib, Seaborn
+- **Libraries:** Numpy, Pnadas, Scikitlearn, Matplotlib, Seaborn
 - **Tools:** Jupyter Notebook
 - **Dataset:** [Inside Give Me Some Credit :: 2011 Competition Data](https://www.kaggle.com/datasets/brycecf/give-me-some-credit-dataset)
 
