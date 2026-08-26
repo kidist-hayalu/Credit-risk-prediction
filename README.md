@@ -1,1 +1,31 @@
 # Credit Risk Prediction - Using Kaggle's Give me some credit dataset
+
+
+## Project Overview
+
+This project explores a person's **credit worthiness** in relations to factors that would categorize them as a risk candidate to give loan to.
+
+Key focus areas:
+- Number of days past deadlines
+- Age
+- Number of Dependents
+- Revolving Utilization of Unsecured Lines
+
+## Project Pipeline
+
+### **1. Data Cleaning and Preparation**
+### **2. Data Analysis**
+### **3. Feature Engineering**
+### **4. Predictive Modeling**
+
+## Tech  Stack
+- **Languages:** Python 3.11+
+- **Libraries:** Numpy, Pnadas, Sickitlearn, Matplotlib, Seaborn
+- **Tools:** Jupyter Notebook
+- **Dataset:** [Inside Give Me Some Credit :: 2011 Competition Data](https://www.kaggle.com/datasets/brycecf/give-me-some-credit-dataset)
+
+## Author
+- Name: Kidist Hayalu Miruts
+- Role: Computer Science Student @ Addis Ababa University
+- Focus: Machine Learning
+- Socials: [LinkedIn](https://www.linkedin.com/in/kidist-hayalu-m) and (Github)[https://github.com/kidist-hayalu]
