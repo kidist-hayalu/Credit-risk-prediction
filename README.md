@@ -14,8 +14,8 @@ Key focus areas:
 ## Project Pipeline
 
 ### **1. Data Cleaning and Preparation**
-### **2. Data Analysis**
-### **3. Feature Engineering**
+### **2. Feature Engineering**
+### **3. Data Analysis**
 ### **4. Predictive Modeling**
 
 ## Tech  Stack
