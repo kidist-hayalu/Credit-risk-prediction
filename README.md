@@ -3,12 +3,12 @@
 
 ## Project Overview
 
-This project explores a person's **credit worthiness** in relations to factors that would categorize them as a risk candidate to give loan to.
+This project explores a person's **credit worthiness** in relations to factors that would categorize them as a risk candidate to give loan to. The projects uses the Random forest model for the predictions.
 
 Key focus areas:
 - Number of days past deadlines
 - Age
-- Number of Dependents
+- Number of Dependents(not including the person asking for the credit)
 - Revolving Utilization of Unsecured Lines
 
 ## Project Pipeline
