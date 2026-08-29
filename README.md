@@ -14,7 +14,7 @@ This project builds an end-to-end predictive analytics pipeline that:
 4. **Trains predictive models** - Uses Random Forest to classify borrowers as credit-worthy or at-risk
 5. **Evaluates performance** - Measures model accuracy and generates classification reports
 
-Key focus areas:
+### Key focus areas:
 - Number of days past deadlines
 - Age
 - Number of Dependents(not including the person asking for the credit)
